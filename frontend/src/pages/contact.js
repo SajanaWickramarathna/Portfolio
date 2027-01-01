@@ -38,7 +38,7 @@ const Contact = () => (
           </p>
 
           <motion.a
-            href="mailto:sajanawickramarathhna143@gmail.com"
+            href="mailto:sajanawickramarathna143@gmail.com"
             className="inline-block bg-gradient-to-r from-[#58A6FF] to-[#A371F7] text-white font-bold px-8 py-4 rounded-full shadow-[0_0_20px_rgba(88,166,255,0.4)] hover:shadow-[0_0_40px_rgba(163,113,247,0.6)] transform hover:-translate-y-1 transition-all duration-300"
             whileTap={{ scale: 0.95 }}
           >
@@ -55,14 +55,14 @@ const Contact = () => (
           viewport={{ once: true }}
         >
           {/* Email Card */}
-          <a href="mailto:sajanawickramarathhna143@gmail.com" className="group block">
+          <a href="mailto:sajanawickramarathna143@gmail.com" className="group block">
             <div className="bg-white/[0.02] backdrop-blur-sm border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.36)] p-6 rounded-2xl flex items-center gap-6 hover:bg-[#58A6FF]/10 hover:border-[#58A6FF]/30 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(88,166,255,0.1)]">
               <div className="w-12 h-12 rounded-full bg-[#0D1117] border border-white/10 flex items-center justify-center text-[#58A6FF] group-hover:bg-[#58A6FF] group-hover:text-white transition-colors duration-300">
                 <FaEnvelope size={20} />
               </div>
               <div>
                 <p className="text-sm text-[#8B949E] font-medium mb-1 uppercase tracking-wider">Email</p>
-                <p className="text-white font-medium group-hover:text-[#58A6FF] transition-colors line-clamp-1">sajanawickramarathhna143@gmail.com</p>
+                <p className="text-white font-medium group-hover:text-[#58A6FF] transition-colors line-clamp-1">sajanawickramarathna143@gmail.com</p>
               </div>
             </div>
           </a>
